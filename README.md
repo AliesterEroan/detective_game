@@ -1,5 +1,10 @@
 # Detective Game — Crime Scene Detective
 
+<div align="center">
+  <img src="assets/icon.png" alt="detective_game Icon" width="128">
+</div>
+
+
 > A Windows 95–styled crime-scene guessing game in pygame-ce, plus a terminal variant and a character-sketch generator minigame — early-stage hobby project.
 
 Pick the guilty suspect by matching the trait clue to one of four suspect cards, rendered in a retro Windows GUI. The repo also contains an alternate text-based "Detective OS" terminal version and a minigame that shells out to a PSD character generator script and displays the result.
